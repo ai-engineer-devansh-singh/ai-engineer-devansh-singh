@@ -1,4 +1,4 @@
-<a href="https://devansh-singh.vercel.app"><img src="assets/banner.png" alt="Devansh Singh. Full Stack AI Engineer in Dublin, Ireland. I build AI products end to end: the app, the backend, the AI itself, and the servers it runs on. Five objects stacked like a tower: a phone, cables, a watch movement, a stethoscope and a shipping container." width="100%"></a>
+<a href="https://devansh-singh.vercel.app"><img src="assets/banner-v4.png" alt="Devansh Singh. Full Stack AI Engineer in Dublin, Ireland. I build AI products end to end: the app, the backend, the AI itself, and the servers it runs on. Five objects stacked like a tower: a phone, cables, a watch movement, a stethoscope and a shipping container." width="100%"></a>
 
 <p align="center">
   <a href="https://devansh-singh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-devansh--singh.vercel.app-D5FF3F?style=for-the-badge&labelColor=0B0B0B" alt="Portfolio"></a>
@@ -10,7 +10,7 @@
 
 ## Descent through the stack
 
-<p align="center"><img src="assets/descent.gif" alt="Animated descent through five layers: Interface, Services, Intelligence, Evidence, Infra." width="100%"></p>
+<p align="center"><img src="assets/descent-v4.gif" alt="Animated descent through five layers: Interface, Services, Intelligence, Evidence, Infra." width="100%"></p>
 
 Every product has five layers. I work on all of them.
 
@@ -35,4 +35,4 @@ Every product has five layers. I work on all of them.
 
 Most of my work lives in private repos. The [portfolio](https://devansh-singh.vercel.app) has the full story.
 
-<a href="mailto:devanshsingh.ireland@gmail.com"><img src="assets/footer.png" alt="Bottom of the stack, with a shipping container. Open to AI/ML, GenAI and full-stack engineering roles. Dublin or remote." width="100%"></a>
+<a href="mailto:devanshsingh.ireland@gmail.com"><img src="assets/footer-v4.png" alt="Bottom of the stack, with a shipping container. Open to AI/ML, GenAI and full-stack engineering roles. Dublin or remote." width="100%"></a>
