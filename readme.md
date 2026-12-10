@@ -6,9 +6,9 @@
   <a href="mailto:devanshsingh.ireland@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-FF7A2F?style=for-the-badge&labelColor=0B0B0B&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<img src="assets/stats-v5.png?v=20261210" alt="GitHub by the numbers: 2,570 contributions in the last 12 months, 300 active days, a 34 day longest streak, 53 repositories (23 public, 30 private). 14 repos shipped code to, 92 contributions on the best day, 7 pull requests, 2,956 contributions since August 2025. Updated 2026-12-10." width="100%">
+<img src="assets/stats-v5.png?v=20261210" alt="GitHub by the numbers: 2,571 contributions in the last 12 months, 300 active days, a 34 day longest streak, 53 repositories (23 public, 30 private). 14 repos shipped code to, 92 contributions on the best day, 7 pull requests, 2,957 contributions since August 2025. Updated 2026-12-10." width="100%">
 
-<img src="assets/heat-v5.png?v=20261210" alt="Contribution heatmap for the last 12 months, drawn in the five-colour palette. 2,570 contributions, 2,450 of them in private repos." width="100%">
+<img src="assets/heat-v5.png?v=20261210" alt="Contribution heatmap for the last 12 months, drawn in the five-colour palette. 2,571 contributions, 2,450 of them in private repos." width="100%">
 
 <img src="assets/langs-v5.png?v=20261210" alt="Languages by code volume: TypeScript 45.6%, Rust 32.9%, HTML 8.7%, Jupyter 5.1%, Python 3.5%, JavaScript 2.9%." width="100%">
 
