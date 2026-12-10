@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Anton';font-weight:400;src:url(fonts/anton-400.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Inter';font-weight:400;src:url(fonts/inter-400.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-600.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Instrument Serif';font-weight:400;src:url(fonts/instrument-serif-400.woff2) format('woff2');font-display:block}
+@font-face{font-family:'JetBrains Mono';font-weight:400;src:url(fonts/jetbrains-mono-400.woff2) format('woff2');font-display:block}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(fonts/jetbrains-mono-700.woff2) format('woff2');font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;overflow:hidden}
+:root{--anton:'Anton',sans-serif;--serif:'Instrument Serif',serif;--inter:'Inter',sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+.s{position:relative;overflow:hidden;font-family:var(--inter);color:#0B0B0B}
+.a{position:absolute}
+img{display:block}
+</style></head><body><div id="root"></div>
+<script src="data.js"></script>
+<script>
+const q=new URLSearchParams(location.search);const scene=q.get('s');const F=+(q.get('f')||0);
+const L=[
+ {id:'interface',n:'01',word:'INTERFACE',what:'What you see',line:'The part people see and touch.',proof:'React Native · 50,000+ users',bg:'#D5FF3F',ink:'#0B0B0B'},
+ {id:'services',n:'02',word:'SERVICES',what:'What it talks to',line:'The part that talks to everything else.',proof:'1,000+ daily transactions',bg:'#FFD21F',ink:'#0B0B0B'},
+ {id:'intelligence',n:'03',word:'INTELLIGENCE',what:'What decides',line:'The part that makes the decisions.',proof:'500+ employees · hours to seconds',bg:'#FF7A2F',ink:'#0B0B0B'},
+ {id:'evidence',n:'04',word:'EVIDENCE',what:'What proves it',line:'The part that proves it works.',proof:'1st prize · Citi Upstart Global',bg:'#2B3BFF',ink:'#FFFFFF'},
+ {id:'infra',n:'05',word:'INFRA',what:'What keeps it running',line:'The part that keeps it running.',proof:'#31 on ProductHunt',bg:'#0B0B0B',ink:'#F1EDE4'}];
+const PAPER='#EDE8DC';
+const rail=(b,s,h)=>`<div class="a" style="left:${s}px;right:${s}px;bottom:${b}px;display:flex;gap:8px">${L.map(l=>`<div style="flex:1;height:${h}px;border-radius:${h/2}px;background:${l.bg};outline:2px solid #0B0B0B"></div>`).join('')}</div>`;
+const S={};
+S.banner=[1600,760,`<div class="s" style="width:1600px;height:760px;background:#D5FF3F">
+<div class="a" style="left:72px;top:52px;font:26px var(--mono)">Full Stack AI Engineer · Dublin, Ireland</div>
+<div class="a" style="left:64px;top:100px;font:272px/.86 var(--anton);letter-spacing:-1px">DEVANSH<br>SINGH</div>
+<div class="a" style="left:72px;top:596px;width:800px;font:46px/1.08 var(--serif)">I build AI products end to end: the app, the backend, the AI itself, and the servers it runs on.</div>
+<img class="a" src="img/totem.webp" style="right:150px;top:24px;height:670px;transform:rotate(1.5deg);filter:drop-shadow(0 30px 28px rgba(0,0,0,.28))">
+<svg class="a" width="176" height="176" viewBox="0 0 100 100" style="right:420px;top:470px;filter:drop-shadow(0 10px 12px rgba(0,0,0,.3))"><defs><path id="c" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><circle cx="50" cy="50" r="49" fill="#0B0B0B"/><text fill="#D5FF3F" font-size="9.4" font-weight="700" font-family="Inter"><textPath href="#c" textLength="228" lengthAdjust="spacing">OPEN TO ROLES · AI ENGINEER · DUBLIN ·</textPath></text><text x="50" y="62" text-anchor="middle" fill="#D5FF3F" font-size="34" font-weight="700" font-family="Inter">↓</text></svg>
+${rail(30,72,16)}</div>`];
+const P=[['1st','Citi Upstart Global','SENTINEL Protocol'],['#31','ProductHunt','Radiq launch day'],['500+','Employees using the RAG assistant','Deloitte USI'],['1,000+','Daily transactions','AI marketplace, MadvIT']];
+S.proof=[1600,400,`<div class="s" style="width:1600px;height:400px;background:${PAPER}"><div class="a" style="left:72px;right:72px;top:70px;display:flex;gap:48px">${P.map(p=>`<div style="flex:1;border-top:4px solid #0B0B0B;padding-top:18px"><div style="font:150px/1 var(--anton)">${p[0]}</div><div style="font-size:27px;font-weight:700;line-height:1.2;margin-top:6px">${p[1]}</div><div style="font-size:23px;opacity:.7;margin-top:4px">${p[2]}</div></div>`).join('')}</div></div>`];
+S.layers=[1600,1200,`<div class="s" style="width:1600px;height:1200px;background:#0B0B0B">${L.map((l,i)=>{const size=Math.min(172,Math.floor(800/(l.word.length*.45)));return `<div class="a" style="left:0;right:0;top:${i*240}px;height:240px;background:${l.bg};color:${l.ink}">
+<div class="a" style="left:72px;top:22px;font:22px var(--mono)">Layer ${l.n} of 05</div>
+<div class="a" style="left:66px;top:48px;font:${size}px/1 var(--anton)">${l.word}</div>
+<div class="a" style="left:860px;top:62px;width:480px"><div style="font:46px/1.05 var(--serif)">${l.what}</div><div style="font-size:22px;opacity:.85;margin-top:8px">${l.line}</div><div style="font:700 19px var(--mono);margin-top:12px;background:${l.ink};color:${l.bg};display:inline-block;padding:5px 14px;border-radius:999px">${l.proof}</div></div>
+<img class="a" src="img/${l.id}.webp" style="right:34px;top:-20px;width:270px;height:270px;transform:rotate(${i%2?7:-7}deg);filter:drop-shadow(0 18px 16px rgba(0,0,0,.35))"></div>`}).join('')}</div>`];
+S.footer=[1600,640,`<div class="s" style="width:1600px;height:640px;background:#0B0B0B;color:${PAPER}">
+<div class="a" style="left:64px;top:64px;font:176px/.9 var(--anton);text-transform:uppercase;white-space:nowrap"><div>Bottom <span style="font:168px var(--serif);text-transform:none;color:#D5FF3F">of the</span></div><div>stack.</div></div>
+<div class="a" style="left:72px;bottom:118px;width:1000px;font-size:27px;opacity:.85">Open to AI/ML, GenAI and full-stack engineering roles. Dublin or remote.</div>
+<div class="a" style="left:72px;bottom:44px;display:flex;gap:14px;font-size:25px;font-weight:700"><div style="background:#D5FF3F;color:#0B0B0B;border-radius:999px;padding:12px 26px">devanshsingh.ireland@gmail.com</div><div style="border:3px solid ${PAPER};border-radius:999px;padding:9px 24px">devansh-singh.vercel.app</div></div>
+<div class="a" style="left:1048px;top:78px;width:500px;height:500px;border-radius:50%;background:#2B3BFF"></div>
+<img class="a" src="img/infra.webp" style="left:1000px;top:120px;width:560px;height:560px;transform:rotate(-8deg);filter:drop-shadow(0 26px 22px rgba(0,0,0,.5))"></div>`];
+// descent frame: 10 frames per layer
+const ease=t=>1-Math.pow(1-Math.min(1,Math.max(0,t)),3);
+function descent(f){const SF=24;const st=Math.min(4,Math.floor(f/SF));const t=f-st*SF;const l=L[st];const pv=L[Math.max(0,st-1)];
+ const wipe=st===0?100:ease(t/5)*100;const fi=Math.min(5,Math.floor(f/20));const wi=ease(t/7);
+ const size=Math.min(236,Math.floor(1040/(l.word.length*.5)));
+ return [1200,540,`<div class="s" style="width:1200px;height:540px;background:${pv.bg}"><div class="a" style="inset:0;background:${l.bg};color:${l.ink};clip-path:inset(0 ${100-wipe}% 0 0)">
+<div class="a" style="left:48px;top:30px;font:20px var(--mono)">Descent through the stack</div>
+<div class="a" style="left:48px;top:66px;display:flex;gap:8px">${L.map((x,i)=>`<div style="width:18px;height:18px;border-radius:9px;background:${x.bg};border:2px solid ${l.ink};opacity:${i===st?1:.35};transform:${i===st?'scale(1.3)':'none'}"></div>`).join('')}</div>
+<div class="a" style="left:0;right:0;top:${70+(1-wi)*60}px;text-align:center;opacity:${wi};font:${size}px/1 var(--anton);white-space:nowrap;color:transparent;-webkit-text-stroke:3px ${l.ink}">${l.word}</div>
+<div class="a" style="left:48px;bottom:52px"><div style="font:19px var(--mono)">Layer ${st+1} of 5</div><div style="font:74px/.95 var(--anton);text-transform:uppercase;width:560px;margin-top:4px">${l.what}</div><div style="font:32px var(--serif);margin-top:10px">${l.line}</div></div>
+<img class="a" src="img/${l.id}.webp" style="right:70px;top:${150+Math.sin(f/4)*10}px;width:360px;height:360px;transform:rotate(${(st%2?1:-1)*(8+Math.sin(f/5)*3)}deg);opacity:${wi};filter:drop-shadow(0 22px 20px rgba(0,0,0,.35))">
+<div class="a" style="left:0;bottom:0;height:6px;width:${(f+1)/120*100}%;background:${l.ink}"></div></div></div>`];}
+
+const fmt=n=>n.toLocaleString('en-US');
+const dlong=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const hdr=(t,sub,ink,x=72,y=48)=>`<div class="a" style="left:${x}px;top:${y}px;font:22px var(--mono);color:${ink}">${sub}</div><div class="a" style="left:${x-4}px;top:${y+26}px;font:96px/1 var(--anton);color:${ink};text-transform:uppercase">${t}</div>`;
+// 1. numbers board
+(function(){const g=GH;
+ const big=[[fmt(g.total),'contributions','in the last 12 months','#D5FF3F','#0B0B0B'],[fmt(g.active),'active days','in the last 12 months','#FFD21F','#0B0B0B'],[g.longest+'','day streak','longest run · '+g.current+' now','#FF7A2F','#0B0B0B'],[g.repos+'','repositories',g.public+' public · '+(g.repos-g.public)+' private','#2B3BFF','#FFFFFF']];
+ const small=[[g.reposCommitted,'repos I shipped code to'],[g.best,'on my best day, '+dlong(g.bestDate).replace(' 2026','')],[g.prs,'pull requests'],[fmt(g.since),'contributions since Aug 2025']];
+ S.stats=[1600,660,`<div class="s" style="width:1600px;height:660px;background:#0B0B0B;color:#F1EDE4">
+ ${hdr('By the numbers','GitHub · refreshed daily · updated '+dlong(g.snap),'#F1EDE4')}
+ ${big.map((b,i)=>`<div class="a" style="left:${72+i*374}px;top:190px;width:352px;height:270px;border-radius:26px;background:${b[3]};color:${b[4]};padding:22px 26px"><div style="font:${b[0].length>4?132:150}px/1 var(--anton)">${b[0]}</div><div style="font:700 34px var(--inter);margin-top:8px;text-transform:uppercase;letter-spacing:.5px">${b[1]}</div><div style="font:22px var(--inter);opacity:.8;margin-top:4px">${b[2]}</div></div>`).join('')}
+ <div class="a" style="left:72px;right:72px;top:500px;display:flex;gap:26px">${small.map(x=>`<div style="flex:1;border-top:3px solid #F1EDE4;padding-top:14px"><div style="font:76px/1 var(--anton);color:#D5FF3F">${fmt(x[0])}</div><div style="font:21px/1.25 var(--inter);opacity:.85;margin-top:6px">${x[1]}</div></div>`).join('')}</div></div>`];})();
+// 2. heatmap
+(function(){const g=GH;const cols=['#1d1d1d','#4a5a12','#9DC321','#D5FF3F','#FFD21F','#FF7A2F'];
+ const lvl=n=>n===0?0:n<=3?1:n<=8?2:n<=18?3:n<=40?4:5;
+ const cell=21,gap=6,x0=96,y0=210;const W=g.weeks.length;
+ let cells='',months='',last=-1;
+ g.weeks.forEach((w,i)=>{w.forEach((n,j)=>{if(g.dates[i][j]>g.snap)return;cells+=`<div class="a" style="left:${x0+i*(cell+gap)}px;top:${y0+j*(cell+gap)}px;width:${cell}px;height:${cell}px;border-radius:5px;background:${cols[lvl(n)]}"></div>`});
+  const mo=new Date(g.dates[i][0]+'T00:00:00Z').getUTCMonth();if(mo!==last&&i<W-1){months+=`<div class="a" style="left:${x0+i*(cell+gap)}px;top:${y0-34}px;font:19px var(--mono);color:#bdb8aa">${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][mo]}</div>`;last=mo}});
+ const dl=['Mon','Wed','Fri'].map((t,k)=>`<div class="a" style="left:40px;top:${y0+(k*2+1)*(cell+gap)-3}px;font:18px var(--mono);color:#bdb8aa">${t}</div>`).join('');
+ S.heat=[1600,520,`<div class="s" style="width:1600px;height:520px;background:#0B0B0B;color:#F1EDE4">
+ ${hdr('Shipping, daily','Every square is a day · '+fmt(g.total)+' contributions · '+fmt(g.private)+' of them in private repos','#F1EDE4')}
+ ${months}${dl}${cells}
+ <div class="a" style="right:72px;bottom:38px;display:flex;align-items:center;gap:8px;font:19px var(--mono);color:#bdb8aa">less ${cols.map(c=>`<div style="width:${cell}px;height:${cell}px;border-radius:5px;background:${c}"></div>`).join('')} more</div></div>`];})();
+// 3. languages
+(function(){const g=GH;const cc=[['#D5FF3F','#0B0B0B'],['#FF7A2F','#0B0B0B'],['#FFD21F','#0B0B0B'],['#2B3BFF','#fff'],['#EDE8DC','#0B0B0B'],['#8d897d','#0B0B0B']];const tot=g.langs.reduce((a,b)=>a+b[1],0);let x=72;
+ const segs=g.langs.map((l,i)=>{const w=1456*l[1]/tot;const el=`<div class="a" style="left:${x}px;top:196px;width:${w-4}px;height:120px;background:${cc[i][0]};border-radius:${i===0?'22px 6px 6px 22px':i===g.langs.length-1?'6px 22px 22px 6px':'6px'}"></div>`;x+=w;return el}).join('');
+ const leg=g.langs.map((l,i)=>`<div style="flex:1"><div style="display:flex;align-items:center;gap:10px;font:700 24px var(--inter)"><span style="width:20px;height:20px;border-radius:6px;background:${cc[i][0]}"></span>${l[0].replace(' Notebook','')}</div><div style="font:76px/1 var(--anton);margin-top:6px">${l[1]}<span style="font-size:38px">%</span></div></div>`).join('');
+ S.langs=[1600,520,`<div class="s" style="width:1600px;height:520px;background:#0B0B0B;color:#F1EDE4">
+ ${hdr('What I write','By code volume across my own repositories, GitHub-measured','#F1EDE4')}
+ ${segs}<div class="a" style="left:72px;right:72px;top:350px;display:flex;gap:24px">${leg}</div></div>`];})();
+// 4. trophies
+(function(){const T=[['1ST','Citi Upstart Global','SENTINEL Protocol','#D5FF3F','#0B0B0B'],['3RD','Upstart Dragon’s Den','Citi · Medinova AI','#FFD21F','#0B0B0B'],['#31','ProductHunt','Radiq launch day','#FF7A2F','#0B0B0B'],['BALDERTON','Launched','Selected, Balderton Capital','#2B3BFF','#fff'],
+ ['TOP','Quarterly performance','Deloitte USI','#0B0B0B','#D5FF3F'],['PUBLISHED','ICSMDI 2023','Blockchain & smart contracts','#EDE8DC','#0B0B0B'],['ERASMUS+','Blended Intensive Programme','ICAM Toulouse, 2026','#D5FF3F','#0B0B0B'],['3 CLOUDS','AWS · Azure AI · Google','Certified','#FFD21F','#0B0B0B']];
+ S.trophies=[1600,820,`<div class="s" style="width:1600px;height:820px;background:#0B0B0B;color:#F1EDE4">${hdr('Trophy shelf','Prizes, launches and papers','#F1EDE4')}
+ ${T.map((t,i)=>{const x=72+(i%4)*374,y=190+Math.floor(i/4)*300;const fs=t[0].length>5?(t[0].length>7?66:84):140;return `<div class="a" style="left:${x}px;top:${y}px;width:352px;height:280px;border-radius:26px;background:${t[3]};color:${t[4]};padding:20px 24px;${t[3]==='#0B0B0B'?'outline:3px solid #D5FF3F;outline-offset:-3px;':''}"><div style="font:${fs}px/1 var(--anton);height:140px;display:flex;align-items:flex-end;padding-bottom:6px">${t[0]}</div><div style="font:700 25px/1.15 var(--inter)">${t[1]}</div><div style="font:21px/1.25 var(--inter);opacity:.8;margin-top:4px">${t[2]}</div></div>`}).join('')}</div>`];})();
+// 5. repo cards
+const CARDS=window.CARDS;
+const ci=+(q.get('c')||0);
+if(scene==='card'){const c=CARDS[ci];S.card=[780,370,`<div class="s" style="width:780px;height:370px;background:${c.bg};color:${c.ink}">
+ <div class="a" style="left:36px;top:30px;width:490px;display:flex;flex-direction:column;gap:12px">
+  <div style="font:700 20px var(--mono);opacity:.8">repo · ${c.n}</div>
+  <div style="font:56px/1 var(--anton);text-transform:uppercase">${c.t}</div>
+  <div style="font:22px/1.32 var(--inter);opacity:.92">${c.d}</div></div>
+ <div class="a" style="left:36px;bottom:26px;display:flex;align-items:center;gap:22px;font:700 21px var(--inter)"><span style="display:flex;align-items:center;gap:8px"><i style="width:16px;height:16px;border-radius:8px;background:${c.lc};display:block"></i>${c.l}</span>${c.star?`<span style="display:flex;align-items:center;gap:6px"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.5 5.7 21.2l1.5-7.1L1.8 9.2 9 8.4z"/></svg>${c.star}</span>`:''}<span style="opacity:.7;font-weight:500">updated ${c.u}</span></div>
+ ${c.tag?`<div class="a" style="right:24px;top:22px;font:700 18px var(--mono);background:${c.ink};color:${c.bg};padding:6px 14px;border-radius:99px">${c.tag}</div>`:''}
+ <img class="a" src="img/${c.o}.webp" style="right:-6px;bottom:-10px;width:250px;height:250px;transform:rotate(${ci%2?-8:8}deg);filter:drop-shadow(0 16px 14px rgba(0,0,0,.35))"></div>`];}
+
+const sc=scene==='descent'?descent(F):S[scene];
+document.getElementById('root').innerHTML=sc[2];document.title=sc[0]+'x'+sc[1];
+</script></body></html>

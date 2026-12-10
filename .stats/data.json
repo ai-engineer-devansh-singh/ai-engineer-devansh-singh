@@ -1,0 +1,30 @@
+{
+ "repos": 53,
+ "public": 23,
+ "langs": [
+  [
+   "TypeScript",
+   45.6
+  ],
+  [
+   "Rust",
+   32.9
+  ],
+  [
+   "HTML",
+   8.7
+  ],
+  [
+   "Jupyter Notebook",
+   5.1
+  ],
+  [
+   "Python",
+   3.5
+  ],
+  [
+   "JavaScript",
+   2.9
+  ]
+ ]
+}

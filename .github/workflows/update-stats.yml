@@ -1,0 +1,44 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # every day, 03:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Refresh stats and redraw images
+        env:
+          # Optional: add a read-only personal token as the STATS_TOKEN secret so private
+          # repo counts and the language mix refresh too. Without it, those two keep their last values.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          PRIVATE_OK: ${{ secrets.STATS_TOKEN != '' && '1' || '0' }}
+        run: node .stats/update.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore: refresh profile stats"
+            git push
+          fi

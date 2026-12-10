@@ -1,0 +1,8 @@
+[
+ {"n":"sentinal","t":"SENTINEL Protocol","d":"Multi-agent sepsis detection. Four specialist agents and an orchestrator deliberate over live wearable vitals, with tiered alerts and an audit trail.","o":"intelligence","bg":"#2B3BFF","ink":"#fff","tag":"1st · Citi Upstart"},
+ {"n":"Rover","t":"Rover","d":"Local analytics for AI coding sessions. Understand how you build with AI.","o":"evidence","bg":"#D5FF3F","ink":"#0B0B0B"},
+ {"n":"ccvoice","t":"ccvoice","d":"Push-to-talk voice typing for the Linux terminal, including Claude Code.","o":"interface","bg":"#FFD21F","ink":"#0B0B0B"},
+ {"n":"layamlmodel","t":"SmartClaim AI","d":"A risk-scoring engine that triages health insurance claims on a 0 to 100 scale. ROC-AUC 99.5% in the repo’s own evaluation.","o":"infra","bg":"#FF7A2F","ink":"#0B0B0B"},
+ {"n":"mcp-server-tool-fetcher","t":"MCP Tool Lister","d":"Connects to MCP servers and lists every tool they expose, with parameters, in a clean CLI.","o":"services","bg":"#0B0B0B","ink":"#F1EDE4"},
+ {"n":"localllm","t":"On-device assistant","d":"A privacy-first AI assistant that runs large language models entirely on your device. No cloud, no data collection.","o":"interface","bg":"#EDE8DC","ink":"#0B0B0B"}
+]
