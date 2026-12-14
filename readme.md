@@ -39,6 +39,6 @@
   <a href="https://github.com/ai-engineer-devansh-singh/localllm"><img src="assets/card-localllm.png?v=20261213" alt="localllm: a privacy-first assistant that runs LLMs on your device. TypeScript." width="49%"></a>
 </p>
 
-Most of my work, including [Radiq](https://www.producthunt.com/products/radiq?launch=radiq), lives in private repos. That's the 2,450 private contributions above.
+Most of my work, including [Radiq](https://www.producthunt.com/products/radiq?launch=radiq), lives in private repos.
 
 <a href="mailto:devanshsingh.ireland@gmail.com"><img src="assets/footer-v4.png" alt="Bottom of the stack, with a shipping container. Open to AI/ML, GenAI and full-stack engineering roles. Dublin or remote." width="100%"></a>
