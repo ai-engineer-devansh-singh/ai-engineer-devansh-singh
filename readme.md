@@ -6,11 +6,11 @@
   <a href="mailto:devanshsingh.ireland@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-FF7A2F?style=for-the-badge&labelColor=0B0B0B&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<img src="assets/stats-v5.png?v=20261223" alt="GitHub by the numbers: 2,693 contributions in the last 12 months, 300 active days, a 34 day longest streak, 53 repositories (23 public, 30 private). 13 repos shipped code to, 92 contributions on the best day, 7 pull requests, 3,196 contributions since August 2025. Updated 2026-12-23." width="100%">
+<img src="assets/stats-v5.png?v=20261224" alt="GitHub by the numbers: 2,700 contributions in the last 12 months, 301 active days, a 34 day longest streak, 53 repositories (23 public, 30 private). 13 repos shipped code to, 92 contributions on the best day, 7 pull requests, 3,203 contributions since August 2025. Updated 2026-12-24." width="100%">
 
-<img src="assets/heat-v5.png?v=20261223" alt="Contribution heatmap for the last 12 months, drawn in the five-colour palette. 2,693 contributions, 2,582 of them in private repos." width="100%">
+<img src="assets/heat-v5.png?v=20261224" alt="Contribution heatmap for the last 12 months, drawn in the five-colour palette. 2,700 contributions, 2,589 of them in private repos." width="100%">
 
-<img src="assets/langs-v5.png?v=20261223" alt="Languages by code volume: TypeScript 45.6%, Rust 32.9%, HTML 8.7%, Jupyter 5.1%, Python 3.5%, JavaScript 2.9%." width="100%">
+<img src="assets/langs-v5.png?v=20261224" alt="Languages by code volume: TypeScript 45.6%, Rust 32.9%, HTML 8.7%, Jupyter 5.1%, Python 3.5%, JavaScript 2.9%." width="100%">
 
 ## Every layer of a product
 
@@ -31,12 +31,12 @@
 ## Public work
 
 <p align="center">
-  <a href="https://github.com/ai-engineer-devansh-singh/sentinal"><img src="assets/card-sentinal.png?v=20261223" alt="sentinal: SENTINEL Protocol, multi-agent sepsis detection. Python." width="49%"></a>
-  <a href="https://github.com/ai-engineer-devansh-singh/Rover"><img src="assets/card-Rover.png?v=20261223" alt="Rover: local analytics for AI coding sessions. Python." width="49%"></a>
-  <a href="https://github.com/ai-engineer-devansh-singh/ccvoice"><img src="assets/card-ccvoice.png?v=20261223" alt="ccvoice: push-to-talk voice typing for the Linux terminal. Python." width="49%"></a>
-  <a href="https://github.com/ai-engineer-devansh-singh/layamlmodel"><img src="assets/card-layamlmodel.png?v=20261223" alt="layamlmodel: SmartClaim AI, insurance claim risk scoring. Python." width="49%"></a>
-  <a href="https://github.com/ai-engineer-devansh-singh/mcp-server-tool-fetcher"><img src="assets/card-mcp-server-tool-fetcher.png?v=20261223" alt="mcp-server-tool-fetcher: lists the tools exposed by MCP servers. Python." width="49%"></a>
-  <a href="https://github.com/ai-engineer-devansh-singh/localllm"><img src="assets/card-localllm.png?v=20261223" alt="localllm: a privacy-first assistant that runs LLMs on your device. TypeScript." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/sentinal"><img src="assets/card-sentinal.png?v=20261224" alt="sentinal: SENTINEL Protocol, multi-agent sepsis detection. Python." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/Rover"><img src="assets/card-Rover.png?v=20261224" alt="Rover: local analytics for AI coding sessions. Python." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/ccvoice"><img src="assets/card-ccvoice.png?v=20261224" alt="ccvoice: push-to-talk voice typing for the Linux terminal. Python." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/layamlmodel"><img src="assets/card-layamlmodel.png?v=20261224" alt="layamlmodel: SmartClaim AI, insurance claim risk scoring. Python." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/mcp-server-tool-fetcher"><img src="assets/card-mcp-server-tool-fetcher.png?v=20261224" alt="mcp-server-tool-fetcher: lists the tools exposed by MCP servers. Python." width="49%"></a>
+  <a href="https://github.com/ai-engineer-devansh-singh/localllm"><img src="assets/card-localllm.png?v=20261224" alt="localllm: a privacy-first assistant that runs LLMs on your device. TypeScript." width="49%"></a>
 </p>
 
 Most of my work, including [Radiq](https://www.producthunt.com/products/radiq?launch=radiq), lives in private repos.
